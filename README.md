@@ -35,8 +35,11 @@ Leaf work therefore starts only once this entry has joined.
 
 - `DESK.json` — desk entry descriptor, schema
   `makefun/desk-entry/v1`, campaign `spec-rego`.
-- `BUILD_NOTES.md` — how this entry was prepared and checked.
 - `LICENSE` — MIT licence for this repository.
+- `.makefun/owner.json` — entrant wallet for prize payout.
+
+Submitted after the round opened on 18 December 2026; joining
+stays free, with no fee, stake, or deposit at any point.
 
 ## Notes
 
